@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Our Story ??</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<link rel="stylesheet"
+href="css/responsive.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Poppins:wght@300;400;500&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+<div class="loader-content">
+
+<h1 id="loaderText"></h1>
+
+<div class="loading-line">
+
+<span></span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- MUSIC -->
+
+<audio
+id="bgMusic"
+loop>
+
+<source
+src="assets/music/bg.mp3"
+type="audio/mp3">
+
+</audio>
+
+
+<button id="musicBtn">
+
+??
+
+</button>
+
+
+
+<!-- STARS -->
+
+<div class="stars"></div>
+
+<div class="twinkling"></div>
+
+
+
+<!-- HERO -->
+
+<section id="hero">
+
+<div class="overlay"></div>
+
+<div class="moon-container">
+
+<img
+src="assets/hero/moon.png"
+class="moon">
+
+</div>
+
+
+<div class="hero-content">
+
+<p class="small-text">
+
+Some stories begin with destiny
+
+</p>
+
+<h1>
+
+Ours began with a message ??
+
+</h1>
+
+<p>
+
+A journey of memories,
+dreams and moments
+
+</p>
+
+
+<button id="journeyBtn">
+
+Begin Journey
+
+</button>
+
+</div>
+
+</section>
+
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+
+<div class="timeline-title">
+
+<p>OUR JOURNEY</p>
+
+<h2>
+
+Moments That Became Memories
+
+</h2>
+
+</div>
+
+
+<div class="timeline-wrapper">
+
+<div class="timeline-line"></div>
+
+
+<div class="timeline-item left reveal">
+
+<div class="memory-card">
+
+<img
+src="assets/timeline/memory1.jpg">
+
+<div class="memory-content">
+
+<span>
+
+Chapter 01
+
+</span>
+
+<h3>
+
+The Beginning
+
+</h3>
+
+<p>
+
+The first message.
+A small moment
+that changed everything.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="timeline-item right reveal">
+
+<div class="memory-card">
+
+<img
+src="assets/timeline/memory2.jpg">
+
+<div class="memory-content">
+
+<span>
+
+Chapter 02
+
+</span>
+
+<h3>
+
+Growing Closer
+
+</h3>
+
+<p>
+
+Conversations became
+memories.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="timeline-item left reveal">
+
+<div class="memory-card">
+
+<img
+src="assets/timeline/memory3.jpg">
+
+<div class="memory-content">
+
+<span>
+
+Chapter 03
+
+</span>
+
+<h3>
+
+Special Days
+
+</h3>
+
+<p>
+
+The days that stayed.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="timeline-item right reveal">
+
+<div class="memory-card">
+
+<img
+src="assets/timeline/memory4.jpg">
+
+<div class="memory-content">
+
+<span>
+
+Chapter 04
+
+</span>
+
+<h3>
+
+Our Story
+
+</h3>
+
+<p>
+
+Still writing
+new chapters.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CHAT SECTION -->
+
+<section id="chatSection">
+
+<div class="chat-heading">
+
+<p>CONVERSATIONS</p>
+
+<h2>
+
+Messages That Stayed
+
+</h2>
+
+</div>
+
+
+<div class="chat-container">
+
+
+<!-- LIVE CHAT -->
+
+<div class="chat-live">
+
+<div class="chat-window">
+
+<div class="chat-header">
+
+?? Our Chat
+
+</div>
+
+<div id="chatMessages">
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- SCREENSHOTS -->
+
+<div class="chat-gallery">
+
+<img
+src="assets/screenshots/chat1.png"
+class="chat-shot">
+
+<img
+src="assets/screenshots/chat2.png"
+class="chat-shot">
+
+<img
+src="assets/screenshots/chat3.png"
+class="chat-shot">
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- CHAT POPUP -->
+
+<div id="imagePopup">
+
+<span id="closePopup">
+
+×
+
+</span>
+
+<img id="popupImg">
+
+</div>
+
+<!-- AI DREAM GALLERY -->
+
+<section id="dreamSection">
+
+<div class="dream-heading">
+
+<p>FUTURE DREAMS</p>
+
+<h2>
+
+Moments We Imagine ?
+
+</h2>
+
+</div>
+
+
+<div class="dream-grid">
+
+<div class="dream-card rotate1">
+
+<img
+src="assets/ai/dream1.jpg">
+
+<div class="dream-text">
+
+Dream #01
+
+<span>
+
+A future memory
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="dream-card rotate2">
+
+<img
+src="assets/ai/dream2.jpg">
+
+<div class="dream-text">
+
+Dream #02
+
+<span>
+
+Somewhere together
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="dream-card rotate3">
+
+<img
+src="assets/ai/dream3.jpg">
+
+<div class="dream-text">
+
+Dream #03
+
+<span>
+
+A place called home
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="dream-card rotate4">
+
+<img
+src="assets/ai/dream4.jpg">
+
+<div class="dream-text">
+
+Dream #04
+
+<span>
+
+Still together
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="dream-card rotate5">
+
+<img
+src="assets/ai/dream5.jpg">
+
+<div class="dream-text">
+
+Dream #05
+
+<span>
+
+The dream chapter
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="dream-card rotate6">
+
+<img
+src="assets/ai/dream6.jpg">
+
+<div class="dream-text">
+
+Dream #06
+
+<span>
+
+Forever story
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MEMORY BOOK -->
+
+<section id="bookSection">
+
+<div class="book-heading">
+
+<p>MEMORY BOOK</p>
+
+<h2>
+
+Pages of Our Story ??
+
+</h2>
+
+</div>
+
+
+<div class="book-container">
+
+<div class="book">
+
+<div class="page active" id="page1">
+
+<h3>Page 1</h3>
+
+<p>
+
+Do you remember the first time we talked?  
+It was simple... but it stayed.
+
+</p>
+
+<button onclick="nextPage()">
+
+Next ?
+
+</button>
+
+</div>
+
+
+
+<div class="page" id="page2">
+
+<h3>Page 2</h3>
+
+<p>
+
+Slowly, conversations became comfort.  
+Comfort became attachment.
+
+</p>
+
+<button onclick="nextPage()">
+
+Next ?
+
+</button>
+
+</div>
+
+
+
+<div class="page" id="page3">
+
+<h3>Page 3</h3>
+
+<p>
+
+Every message felt like a small heartbeat.
+
+</p>
+
+<button onclick="nextPage()">
+
+Next ?
+
+</button>
+
+</div>
+
+
+
+<div class="page" id="page4">
+
+<h3>Final Page ??</h3>
+
+<p>
+
+And now...  
+this is not just a memory anymore.
+
+It is a story I never want to end.
+
+</p>
+
+<button onclick="restartBook()">
+
+Restart Book ??
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SECRET TRIGGER -->
+
+<div id="secretTrigger">
+??
+</div>
+
+
+<!-- SECRET ROOM -->
+
+<div id="secretRoom">
+
+<div class="secret-box">
+
+<h1>?? Secret Room</h1>
+
+<p>
+
+Enter password to unlock our hidden world
+
+</p>
+
+
+<input
+type="password"
+id="secretInput"
+placeholder="Enter password...">
+
+
+<button onclick="checkSecret()">
+
+Unlock ??
+
+</button>
+
+
+<p id="secretError"></p>
+
+</div>
+
+</div>
+
+
+<!-- SECRET CONTENT -->
+
+<div id="secretContent">
+
+<div class="secret-inner">
+
+
+<h1>
+
+You found it ??
+
+</h1>
+
+
+<p>
+
+Not everyone reaches here...  
+but you did.
+
+</p>
+
+
+<div class="secret-gallery">
+
+<img src="assets/secret/secret1.jpg">
+
+<img src="assets/secret/secret2.jpg">
+
+<img src="assets/secret/secret3.jpg">
+
+</div>
+
+
+<p class="final-note">
+
+No matter where life goes...  
+this moment will stay forever.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- FINAL ENDING -->
+
+<section id="finalScene">
+
+<canvas id="fireworks"></canvas>
+
+<div class="final-content">
+
+<h1 id="finalText"></h1>
+
+<p>
+
+Every memory... every moment...
+
+became a part of this story ??
+
+</p>
+
+
+<button id="replayBtn">
+
+Replay Journey ??
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
